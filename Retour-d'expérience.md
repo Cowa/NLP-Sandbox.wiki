@@ -25,3 +25,7 @@ Un poil moins divertissante que la curation, la correction permet de valider ou 
 ### Python NLTK
 
 La bibliothèque NLTK offre une grande palette de fonctionnalités pour des tâches liées au TALN. Son API est très simple d'utilisation et bien documenté. De plus, de nombreux tutoriaux se trouvent sur le Web de l'Internet des médias. Comparé à CoreNLP ou OpenNLP provenant du monde Java, il est bien plus utilisé et populaire. On retrouve donc plus de ressources à son sujet. Mais point faible face à CoreNLP et OpenNLP, de part le langage Python, il ne bénéficie pas de l'écosystème de la JVM et de la *type-safety*. Rendant Python NLTK moins *production-ready* par défaut.
+
+### Bash
+
+Retour à la pré-histoire. L'utilisation du bash reste tout de même très utile et pertinente. Il faut juste savoir quand l'utiliser et quand il ne le faut pas. Le bash doit apparaître dans des petits scripts jetables.
