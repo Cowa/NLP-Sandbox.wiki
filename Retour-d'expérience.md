@@ -1,4 +1,4 @@
-## Retour d'expérience
+## Retours d'expériences
 
 par Brice Thomas
 
@@ -21,3 +21,7 @@ La partie curation est un peu plus ludique que l'annotation. On compare les anno
 ![correction2](https://cloud.githubusercontent.com/assets/1422403/7066637/da9cc6b0-dec4-11e4-9f54-6006e1fd00fb.jpg)
 
 Un poil moins divertissante que la curation, la correction permet de valider ou non les propositions d'annotations provenant d'autres utilisateurs. Pas forcément simple de cerner son utilisation les premières minutes, un passage obligatoire par le guide d'utilisateur est conseillé pour être sûr de ce que l'on fait... plus ou moins. Mais bon, une fois fait, c'est aisé. Et on est presque fier de soit.
+
+### Python NLTK
+
+La bibliothèque NLTK offre une grande palette de fonctionnalités pour des tâches liées au TALN. Son API est très simple d'utilisation et bien documenté. De plus, de nombreux tutoriaux se trouvent sur le Web de l'Internet des médias. Comparé à CoreNLP ou OpenNLP provenant du monde Java, il est bien plus utilisé et populaire. On retrouve donc plus de ressources à son sujet. Mais point faible face à CoreNLP et OpenNLP, de part le langage Python, il ne bénéficie pas de l'écosystème de la JVM et de la *type-safety*. Rendant Python NLTK moins *production-ready* par défaut.
