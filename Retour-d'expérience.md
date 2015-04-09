@@ -2,8 +2,16 @@
 
 ### WebAnno
 
+WebAnno	est un logiciel	d'annotation de textes.	De nombreuses fonctionnalités le rendent intéressant, notamment son côté multi-utilisateurs. Les textes peuvent être annotés par plusieurs personnes en même temps, apportant un grand gain de temps sur les annotations et sur le partage de celles-ci. WebAnno se veut moderne et il est entièrement utilisable depuis un navigateur Web, ce qui est un important avantage.
+
 #### Annotation
 
+Rien de plus par rapport à la dernière fois... on clique, on clique, on sélectionne, on clique et on valide. C'est simple mais un peu long. La souris et donc le poignet sont très sollicités. L'interface homme-machine pourrait être revue pour une meilleure expérience utilisateur #ux.
+
 #### Curation
+
+![curation2](https://cloud.githubusercontent.com/assets/1422403/7066548/2b02cb5a-dec4-11e4-8be1-4f22c915d3a7.jpg)
+
+La partie curation est un peu plus ludique que l'annotation. On compare les annotations de mêmes documents par des personnes différentes. L'interface propose un visuel assez clair pour admirer la bonne fusion des annotations ou bien leur conflit.
 
 #### Correction
