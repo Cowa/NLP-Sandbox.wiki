@@ -40,4 +40,4 @@ Une fois la schéma d'annotation prêt, il est temps d'annoter! **Annotons!**
 
 Hey! Non! Surtout pas!
 
-Avoir définit un schéma à plusieurs ne signifie pas qu'on a tous en tête la même façon d'aborder l'annotation. En effet, pour un tel le message X serait de la classe A, alors que pour un autre ce même message serait plutôt de la classe B. Pour régler (plus ou moins...) ces problèmes, il faut définir un guide d'annotation. Et marquer explicitement toutes les règles pour obtenir une annotation le plus hétérogène possible inter-annotateurs.
+Avoir définit un schéma à plusieurs ne signifie pas qu'on a tous en tête la même façon d'aborder l'annotation. En effet, pour un tel le message X serait de la classe A, alors que pour un autre ce même message serait plutôt de la classe B. Pour régler (plus ou moins...) ces problèmes, il faut définir un guide d'annotation. Et marquer explicitement toutes les règles pour obtenir une annotation la plus hétérogène possible inter-annotateurs.
