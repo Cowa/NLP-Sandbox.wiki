@@ -28,4 +28,10 @@ La bibliothèque NLTK offre une grande palette de fonctionnalités pour des tâc
 
 ### Bash
 
-Retour à la pré-histoire. L'utilisation du bash reste tout de même très utile et pertinente. Il faut juste savoir quand l'utiliser et quand il ne le faut pas. Le bash doit apparaître dans des petits scripts jetables.
+Retour à la pré-histoire. L'utilisation du bash reste tout de même très utile et pertinente. Il faut juste savoir quand l'utiliser et quand il ne le faut pas. Le bash doit apparaître dans des petits scripts jetables. Il ne doit pas être réutilisable. Ou alors c'est du bash de qualité.
+
+### Définition du schéma d'annotation
+
+La définition du schéma d'annotation est une tâche primordiale avant de se lancer dans l'annotation en elle-même. Il faut être capable de créer un schéma pertinent par rapport à notre demande. Car s'il ne l'est pas, l'annotation ne sera pas exploitable et servira donc à rien. C'est qui est... embêtant. Sauf si on aime annoter par simple plaisir.
+
+Définir à plusieurs un schéma est important. Encore faut-il que tout le monde connaisse réellement la problématique pour pouvoir proposer et/ou critiquer des propositions. Le dialogue est donc important et la remise en question est de vigueur.
