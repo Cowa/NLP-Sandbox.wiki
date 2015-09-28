@@ -3,7 +3,7 @@
 ### UIMA like
 
 - Analysis Engine
-- Clever CAS
+- CAS
 - Pipeline
 - ...
 
@@ -13,3 +13,5 @@
 - Concurrent
 - Distributed
 - Functional (Scala <3)
+- Immutable CAS
+
