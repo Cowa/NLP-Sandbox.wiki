@@ -12,7 +12,7 @@ Le coup de la démo dans le README qui pointe sur une `404` et la réponse du ma
 
 La lib n'est plus maintenue c'est clair.
 
-Une vraie documentation est inexistante aussi, forcément ça aide pas. Pour savoir comment l'utiliser, il faut regarder les tests. Et là on a une aperçu de l'API.
+Une vraie documentation est inexistante aussi, forcément ça aide pas. Pour savoir comment l'utiliser, il faut regarder les tests. Et là on a un aperçu de l'API.
 
 Puis on tombe sur ça par exemple: 
 ```java
@@ -26,4 +26,6 @@ modelBuilder.vocabularyName = vocabulary;
 ```
 
 Ça c'est du beau builder. Ok la fonction du builder est respectée. Mais son API est... inexistante. Un builder sans chaining c'est moche.  
-Et pour en finir avec ce builder: un `MauiModelBuilder` construit un... `MauiFilter`. Ah bah oui. LO-GI-QUE. 
+Et pour en finir avec ce builder: un `MauiModelBuilder` construit un... `MauiFilter`.
+
+![facepalm](http://i.imgur.com/iWKad22.jpg?fb) 
