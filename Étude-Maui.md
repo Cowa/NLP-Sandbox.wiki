@@ -14,3 +14,15 @@ La lib n'est plus maintenue c'est clair.
 
 Une vraie documentation est inexistante aussi, forcément ça aide pas. Pour savoir comment l'utiliser, il faut regarder les tests. Et là on a une aperçu de l'API.
 
+Puis on tombe sur ça par exemple: 
+```java
+MauiModelBuilder modelBuilder = new MauiModelBuilder();
+
+// Settings for the model builder
+modelBuilder.inputDirectoryName = trainDir;
+modelBuilder.modelName = modelName;
+modelBuilder.vocabularyFormat = format;
+modelBuilder.vocabularyName = vocabulary;
+```
+
+Ça c'est du beau builder. Ok la fonction du builder est respectée. Mais son API est... inexistante.
