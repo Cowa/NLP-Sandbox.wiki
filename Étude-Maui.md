@@ -54,5 +54,26 @@ List<MauiTopics> allDocumentsTopics = topicExtractor.extractTopics(testDocs);
 topicExtractor.printTopics(allDocumentsTopics);
 ```
 
-Encore une fois, l'API donne envie. Alors il faut à la main gérer tous ses attributs.  
+Encore une fois, l'API donne envie. Il faut gérer à la main tout ses attributs.
 Ensuite, il ne faut surtout pas oublier de faire `loadModel()` ! Sinon en faisant `extractTopics(...)`, bonjour le `NullPointerException`.
+
+Très clairement, le constructeur de `MauiTopicExtractor` devrait s'occuper de `loadModel()`. Mais pour ça il faudrait avoir un constructeur autre que celui par défaut des objets en Java. Et vu le nombre d'attributs de la classe, il faudrait une factory ou un vrai builder pour faciliter son utilisation.
+
+En gros ça pourrait donner ça: 
+
+```java 
+TopicExtractorBuilder builder = new TopicExtractorBuilder();
+builder
+  .setInputDirectoryName(testDir)
+  .setModelName(modelName)
+  .setVocabularyName(vocabulary)
+  .setVocabularyFormat(format)
+  .setTopicProbability(0.0);
+
+// Build a MauiTopicExtractor, its constructor take care of loading the model
+MauiTopicExtractor topicExtractor = builder.build();
+topicExtractor.extractTopics(testDocs);
+```
+
+On respirerait déjà mieux.
+
