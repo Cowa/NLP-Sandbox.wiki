@@ -29,3 +29,30 @@ modelBuilder.vocabularyName = vocabulary;
 Et pour en finir avec ce builder: un `MauiModelBuilder` construit un... `MauiFilter`.
 
 ![facepalm](http://i.imgur.com/iWKad22.jpg?fb) 
+
+Puis ensuite ça continue et on trouve le `MauiTopicExtractor`: 
+
+```java
+// Run model builder
+List<MauiDocument> trainingDocs = DataLoader.loadTestDocuments(trainDir);
+MauiFilter mauiFilter = modelBuilder.buildModel(trainingDocs);
+modelBuilder.saveModel(mauiFilter);
+
+// Settings for topic extractor
+MauiTopicExtractor topicExtractor = new MauiTopicExtractor();
+
+topicExtractor.inputDirectoryName = testDir;
+topicExtractor.modelName = modelName;
+topicExtractor.vocabularyName = vocabulary;
+topicExtractor.vocabularyFormat = format;
+topicExtractor.setTopicProbability(0.0);
+
+// Run topic extractor
+topicExtractor.loadModel();
+List<MauiDocument> testDocs = DataLoader.loadTestDocuments(testDir);
+List<MauiTopics> allDocumentsTopics = topicExtractor.extractTopics(testDocs);
+topicExtractor.printTopics(allDocumentsTopics);
+```
+
+Encore une fois, l'API donne envie. Alors il faut à la main gérer tous ses attributs.  
+Ensuite, il ne faut surtout pas oublier de faire `loadModel()` ! Sinon en faisant `extractTopics(...)`, bonjour le `NullPointerException`.
