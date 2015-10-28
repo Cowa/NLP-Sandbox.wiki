@@ -59,6 +59,8 @@ topicExtractor.printTopics(allDocumentsTopics);
 Encore une fois, l'API donne envie. Il faut gérer à la main tout ses attributs.
 Ensuite, il ne faut surtout pas oublier de faire `loadModel()` ! Sinon en faisant `extractTopics(...)`, bonjour le `NullPointerException`.
 
+![facepalm](http://i.imgur.com/iWKad22.jpg?fb) 
+
 Très clairement, le constructeur de `MauiTopicExtractor` devrait s'occuper de `loadModel()`. Mais pour ça il faudrait avoir un constructeur autre que celui par défaut des objets en Java. Et vu le nombre d'attributs de la classe, il faudrait une factory ou un vrai builder pour faciliter son utilisation.
 
 En gros ça pourrait donner ça: 
@@ -80,4 +82,3 @@ topicExtractor.extractTopics(testDocs);
 On respirerait déjà mieux.
 
 Bref. Cette lib n'a pas du tout été pensé pour être utilisée et améliorée. Mais d'un côté c'est compréhensible, personne ne l'utilise et elle n'est plus maintenue. CQFD.
-
