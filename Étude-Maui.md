@@ -25,4 +25,5 @@ modelBuilder.vocabularyFormat = format;
 modelBuilder.vocabularyName = vocabulary;
 ```
 
-Ça c'est du beau builder. Ok la fonction du builder est respectée. Mais son API est... inexistante.
+Ça c'est du beau builder. Ok la fonction du builder est respectée. Mais son API est... inexistante. Un builder sans chaining c'est moche.  
+Et pour en finir avec ce builder: un `MauiModelBuilder` construit un... `MauiFilter`. Ah bah oui. LO-GI-QUE. 
