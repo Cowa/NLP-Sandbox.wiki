@@ -8,6 +8,8 @@ Dans cette étude, on va rapporter le fonctionnement global de Maui. L'idée est
 
 ## 2. Fiabilité de Maui
 
+TL;DR: Do not use Maui
+
 Le coup de la démo dans le README qui pointe sur une `404` et la réponse du maintainer à ce sujet dans une [issue](https://github.com/zelandiya/maui/issues/2) donne déjà un bon aperçu de la fiabilité de cette lib. Ensuite, un projet qui est maintenu ET utilisé devrait avoir beaucoup plus d'activités. Ici ce n'est pas le cas quand on regarde les commits. Le dernier commit touchant vraiment au code date du 7 septembre 2014. Le reste c'est du `pom.xml`(pas étonnant vu comment c'est chiant le XML, `sbt` rules <3).
 
 La lib n'est plus maintenue c'est clair.
