@@ -77,3 +77,5 @@ topicExtractor.extractTopics(testDocs);
 
 On respirerait déjà mieux.
 
+Bref. Cette lib n'a pas du tout été pensé pour être utilisée et améliorée. Mais d'un côté c'est compréhensible, personne ne l'utilise et elle n'est plus maintenue. CQFD.
+
