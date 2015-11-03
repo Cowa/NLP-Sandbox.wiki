@@ -102,3 +102,15 @@ MauiTopicExtractor -l data/term_assignment/test/ -m assignment_model -v agrovoc 
 MauiModelBuilder -l data/wikipedia_indexing/train/ -m indexing_model -v wikipedia -w enwiki@localhost  
 MauiTopicExtractor -l data/wikipedia_indexing/test/ -m indexing_model -v wikipedia -w enwiki@localhost  
 ```
+
+Ça c'est l'usage au terminal, ça nous sera pas du tout utile pour l'intégration avec UIMA. Manquerait plus qu'à faire des appels systèmes. On va utiliser directement la lib. Mais pour ça, on est obliger de regarder le code.  
+
+Assez rapidement on remarque que les résultats sont tous du format `MauiTopics`, avec comme attributs: 
+```java 
+private List<Topic> topics;
+private String filePath;
+private int possibleCorrect;
+```
+
+Les `MauiTopics` représentent les topics pour un document. D'où la liste de `Topic`.  
+D'ailleurs, ces deux classes sont dans le package `util`. Ouais... bon passons. 
