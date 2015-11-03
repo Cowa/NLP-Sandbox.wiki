@@ -10,7 +10,7 @@ Dans cette étude, on va rapporter le fonctionnement global de Maui. L'idée est
 
 **TL;DR: Do not use Maui**
 
-Le coup de la démo dans le README qui pointe sur une `404` et la réponse du maintainer à ce sujet dans une [issue](https://github.com/zelandiya/maui/issues/2) donne déjà un bon aperçu de la fiabilité de cette lib. Ensuite, un projet qui est maintenu ET utilisé devrait avoir beaucoup plus d'activités. Ici ce n'est pas le cas quand on regarde les commits. Le dernier commit touchant vraiment au code date du 7 septembre 2014. Le reste c'est du `pom.xml`(pas étonnant vu comment c'est chiant le XML, `sbt` rules <3).
+Le coup de la démo dans le README qui pointe sur une `404` et la réponse du maintainer à ce sujet dans une [issue](https://github.com/zelandiya/maui/issues/2) donne déjà un bon aperçu de la fiabilité de cette lib. Ensuite, un projet qui est maintenu ET utilisé devrait avoir beaucoup plus d'activités. Ici ce n'est pas le cas quand on regarde les commits. Le dernier commit touchant vraiment au code date du 7 septembre 2014. Le reste c'est du `pom.xml`.
 
 La lib n'est plus maintenue c'est clair.
 
@@ -82,3 +82,23 @@ topicExtractor.extractTopics(testDocs);
 On respirerait déjà mieux.
 
 Bref. Cette lib n'a pas du tout été pensé pour être utilisée et améliorée. Mais d'un côté c'est compréhensible, personne ne l'utilise et elle n'est plus maintenue. CQFD.
+
+## 3. Cas d'utilisation
+
+Evil copy/paste :smiling_imp: 
+
+**Automatic tagging and keyphrase extraction - when topics are extracted from document text itself**
+```
+MauiModelBuilder -l data/automatic_tagging/train/ -m tagging_model  
+MauiTopicExtractor -l data/automatic_tagging/test/ -m tagging_model  
+```  
+**Term assignment - when topics are taken from a controlled vocabulary in SKOS format**
+```
+MauiModelBuilder -l data/term_assignment/train/ -m assignment_model -v agrovoc -f skos  
+MauiTopicExtractor -l data/term_assignment/test/ -m assignment_model -v agrovoc -f skos  
+```
+**Topic indexing with Wikipedia - when topics are Wikipedia article titles.** Note in this case WikipediaMiner needs to be installed and running first
+```
+MauiModelBuilder -l data/wikipedia_indexing/train/ -m indexing_model -v wikipedia -w enwiki@localhost  
+MauiTopicExtractor -l data/wikipedia_indexing/test/ -m indexing_model -v wikipedia -w enwiki@localhost  
+```
