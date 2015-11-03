@@ -114,3 +114,5 @@ private int possibleCorrect;
 
 Les `MauiTopics` représentent les topics pour un document. D'où la liste de `Topic`.  
 Cesire sur le gâteau, ces deux classes sont dans le package `util`. Ouais... bon passons.
+
+Avec UIMA, il faudrait créer un Type System avec `DocumentTopics`, qui sera la réprésentation de `MauiTopics`, mais avec un nom plus intelligent. Et aussi `Topics` bien sûr.
