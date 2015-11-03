@@ -83,7 +83,7 @@ On respirerait déjà mieux.
 
 Bref. Cette lib n'a pas du tout été pensé pour être utilisée et améliorée. Mais d'un côté c'est compréhensible, personne ne l'utilise et elle n'est plus maintenue. CQFD.
 
-## 3. Cas d'utilisation
+## 3. Cas d'utilisation et mini-transposage UIMA
 
 Evil copy/paste :smiling_imp: 
 
@@ -103,7 +103,7 @@ MauiModelBuilder -l data/wikipedia_indexing/train/ -m indexing_model -v wikipedi
 MauiTopicExtractor -l data/wikipedia_indexing/test/ -m indexing_model -v wikipedia -w enwiki@localhost  
 ```
 
-Ça c'est l'usage au terminal, ça nous sera pas du tout utile pour l'intégration avec UIMA. Manquerait plus qu'à faire des appels systèmes. On va utiliser directement la lib. Mais pour ça, on est obliger de regarder le code.  
+Ça c'est l'usage au terminal. Et c'est tout ce qu'on trouvera dans le wiki de Maui. Ça nous sera pas du tout utile pour l'intégration avec UIMA. Manquerait plus qu'à faire des appels systèmes. On va utiliser directement la lib. Mais pour ça, on est obliger de regarder le code.  
 
 Assez rapidement on remarque que les résultats sont tous du format `MauiTopics`, avec comme attributs: 
 ```java 
@@ -113,4 +113,4 @@ private int possibleCorrect;
 ```
 
 Les `MauiTopics` représentent les topics pour un document. D'où la liste de `Topic`.  
-D'ailleurs, ces deux classes sont dans le package `util`. Ouais... bon passons. 
+Cesire sur le gâteau, ces deux classes sont dans le package `util`. Ouais... bon passons.
