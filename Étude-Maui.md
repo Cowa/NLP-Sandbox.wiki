@@ -116,3 +116,8 @@ Les `MauiTopics` représentent les topics pour un document. D'où la liste de `T
 Cesire sur le gâteau, ces deux classes sont dans le package `util`. Ouais... bon passons.
 
 Avec UIMA, il faudrait créer un Type System avec `DocumentTopics`, qui sera la réprésentation de `MauiTopics`, mais avec un nom plus intelligent. Et aussi `Topics` bien sûr.
+
+## 4. Conclusion
+
+Je reste très dubitatif face au choix d'intégrer Maui dans UIMA. C'est possible, mais la lib ne donne pas envie. Du tout.
+
