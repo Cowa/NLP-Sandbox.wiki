@@ -117,6 +117,10 @@ Cesire sur le gâteau, ces deux classes sont dans le package `util`. Ouais... bo
 
 Avec UIMA, il faudrait créer un Type System avec `DocumentTopics`, qui sera la réprésentation de `MauiTopics`, mais avec un nom plus intelligent. Et aussi `Topics` bien sûr.
 
+Et en AnalysisEngine on aurait un `TopicExtractorAnalysisEngine` qui fera tout le nécessaire avec le MauiModelBuilder et le MauiTopicExtractor.
+
+Niveau ressources, on aura les différents formats d'entrées possibles. Du texte simple, du vocabulaire au format SKOS et une dernière avec les données Wikipédia.
+
 ## 4. Conclusion
 
 Je reste très dubitatif face au choix d'intégrer Maui dans UIMA. C'est possible, mais la lib ne donne pas envie. Du tout.
