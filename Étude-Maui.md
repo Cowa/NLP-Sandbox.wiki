@@ -123,5 +123,5 @@ Niveau ressources, on aura les différents formats d'entrées possibles. Du text
 
 ## 4. Conclusion
 
-Je reste très dubitatif face au choix d'intégrer Maui dans UIMA. C'est possible, mais la lib ne donne pas envie. Du tout.
+Je reste très dubitatif face au choix d'intégrer Maui dans UIMA. C'est possible et même facile, mais la lib ne donne pas envie. Du tout.
 
