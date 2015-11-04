@@ -1,3 +1,7 @@
+# Maui
+
+*Brice Thomas*
+
 ## 1. Introduction
 
 [Maui](https://github.com/zelandiya/maui) est une lib à l'abandon par son maintainer et dont la qualité du code et de l'API laisse à désirer (cf. section 2 pour plus de détails). Mais sinon, Maui permet d'identifier les topics dans un texte (keywords, keyphrases, vocabulary terms, descriptors...).
@@ -28,9 +32,7 @@ modelBuilder.vocabularyName = vocabulary;
 ```
 
 Ça c'est du beau builder. Ok la fonction du builder est respectée. Mais son API est... inexistante. Un builder sans chaining c'est moche.  
-Et pour en finir avec ce builder: un `MauiModelBuilder` construit un... `MauiFilter`.
-
-![facepalm](http://i.imgur.com/iWKad22.jpg?fb) 
+Et pour en finir avec ce builder: un `MauiModelBuilder` construit un... `MauiFilter`. 
 
 Puis ensuite ça continue et on trouve le `MauiTopicExtractor`: 
 
@@ -59,8 +61,6 @@ topicExtractor.printTopics(allDocumentsTopics);
 Encore une fois, l'API donne envie. Il faut gérer à la main tout ses attributs.
 Ensuite, il ne faut surtout pas oublier de faire `loadModel()` ! Sinon en faisant `extractTopics(...)`, bonjour le `NullPointerException`.
 
-![facepalm](http://i.imgur.com/iWKad22.jpg?fb) 
-
 Très clairement, le constructeur de `MauiTopicExtractor` devrait s'occuper de `loadModel()`. Mais pour ça il faudrait avoir un constructeur autre que celui par défaut des objets en Java. Et vu le nombre d'attributs de la classe, il faudrait une factory ou un vrai builder pour faciliter son utilisation.
 
 En gros ça pourrait donner ça: 
@@ -85,7 +85,7 @@ Bref. Cette lib n'a pas du tout été pensé pour être utilisée et améliorée
 
 ## 3. Cas d'utilisation et mini-transposage UIMA
 
-Evil copy/paste :smiling_imp: 
+Evil copy/paste
 
 **Automatic tagging and keyphrase extraction - when topics are extracted from document text itself**
 ```
